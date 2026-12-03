@@ -1,0 +1,5 @@
+.build/
+build/
+.backup/
+*.app
+.DS_Store
